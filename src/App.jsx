@@ -1,6 +1,6 @@
 import { Routes, Route, NavLink } from 'react-router-dom'
 import { ItemsList } from './pages/ItemsList'
-import { ItemDetials } from './pages/ItemDetails'
+import { ItemDetails } from './pages/ItemDetails'
 
 import './App.css'
 
@@ -20,7 +20,7 @@ export const App = () => {
 
       <Routes>
         <Route path="/" element={<ItemsList />} />
-        <Route path="/item/:itemId" element={<ItemDetials />} />
+        <Route path="/item/:itemId" element={<ItemDetails />} />
       </Routes>
     </>
   )
